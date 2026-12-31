@@ -5,7 +5,7 @@ Recycle Map is a platform created to make it easier to find waste collection poi
 ### [**Access the project →**](https://recycle-map-one.vercel.app/)
 ### [**Video demo →**](https://youtu.be/NCOpt794lYE)
 
-![Demo](/github/demo-03.gif)
+![Demo](/github/demo.gif)
 
 
 ## About the project
